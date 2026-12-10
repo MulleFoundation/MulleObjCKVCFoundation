@@ -2,15 +2,7 @@
 
 
 
-
-
-
-
-
-
-
-
-* runtime tooling dependency renamed to mulle-objc/mulle-objc-tools
+* point the mulle-sde references to https://mulle-sde.github.io/ instead of the dead //github.com/mulle-sde path
 
 ## 0.21.0
 
