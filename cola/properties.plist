@@ -10,6 +10,7 @@
       repo="MulleObjCKVCFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCKVCFoundation";
       license="BSD-3-Clause";
+      version="0.21.2";
    };
    dependencies =
    (
